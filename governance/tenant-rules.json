@@ -1,1 +1,1 @@
-{ not json
+{"schemaVersion":1,"thresholds":{"acceptanceCriteriaMinimum":4,"givenWhenThenMinimum":4},"modes":{"discovery":"block"}}
