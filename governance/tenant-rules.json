@@ -1,1 +1,1 @@
-{"schemaVersion":1,"thresholds":{"acceptanceCriteriaMinimum":10,"givenWhenThenMinimum":4},"modes":{"discovery":"block","definition-of-ready":"warn"},"note":"Staging smoke note from the platform team","zzzUnknownKey":1}
+{ not json
